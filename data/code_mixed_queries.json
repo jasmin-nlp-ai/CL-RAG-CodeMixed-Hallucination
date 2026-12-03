@@ -1,0 +1,76 @@
+[
+  {
+    "query": "MBZUAI students ki scholarship untunda?",
+    "category": "scholarship"
+  },
+  {
+    "query": "MBZUAI lo PhD programs em unnayi?",
+    "category": "phd"
+  },
+  {
+    "query": "RAG ante enti?",
+    "category": "rag"
+  },
+  {
+    "query": "QLoRA ante enti?",
+    "category": "qlora"
+  },
+  {
+    "query": "Hallucination ante enti?",
+    "category": "hallucination"
+  },
+  {
+    "query": "Cross linguistic retrieval ante enti?",
+    "category": "crosslingual"
+  },
+  {
+    "query": "BGE-M3 evaru develop chesaru?",
+    "category": "embedding"
+  },
+  {
+    "query": "MBZUAI ekkada undi?",
+    "category": "location"
+  }
+]
+[
+  {
+    "query": "MBZUAI students ki scholarship untunda?",
+    "category": "scholarship"
+  },
+  {
+    "query": "MBZUAI lo PhD programs em unnayi?",
+    "category": "phd"
+  },
+  {
+    "query": "RAG ante enti?",
+    "category": "rag"
+  },
+  {
+    "query": "QLoRA ante enti?",
+    "category": "qlora"
+  },
+  {
+    "query": "Hallucination ante enti?",
+    "category": "hallucination"
+  },
+  {
+    "query": "Cross linguistic retrieval ante enti?",
+    "category": "crosslingual"
+  },
+  {
+    "query": "BGE-M3 evaru develop chesaru?",
+    "category": "embedding"
+  },
+  {
+    "query": "MBZUAI ekkada undi?",
+    "category": "location"
+  },
+  {
+    "query": "AI research opportunities MBZUAI lo unnaya?",
+    "category": "research"
+  },
+  {
+    "query": "Machine Learning related PhD MBZUAI lo unda?",
+    "category": "phd"
+  }
+]

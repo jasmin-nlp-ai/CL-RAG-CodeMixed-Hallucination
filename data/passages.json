@@ -1,18 +1,54 @@
 [
-    {
-        "id": 1,
-        "text": "Nagarjuna Sagar Dam was constructed between 1955 and 1967 across the Krishna River."
-    },
-    {
-        "id": 2,
-        "text": "Chandrayaan-3 was launched on 14 July 2023 by ISRO."
-    },
-    {
-        "id": 3,
-        "text": "Andhra University is located in Visakhapatnam."
-    },
-    {
-        "id": 4,
-        "text": "MBZUAI is the world's first graduate-level AI university located in Abu Dhabi."
-    }
+  {
+    "id": 1,
+    "text": "MBZUAI is the world's first graduate-level AI university located in Abu Dhabi."
+  },
+  {
+    "id": 2,
+    "text": "Chandrayaan-3 was launched on 14 July 2023 by ISRO."
+  },
+  {
+    "id": 3,
+    "text": "Andhra University is located in Visakhapatnam."
+  },
+  {
+    "id": 4,
+    "text": "RAG stands for Retrieval Augmented Generation."
+  },
+  {
+    "id": 5,
+    "text": "Large Language Models can hallucinate when factual evidence is missing."
+  },
+  {
+    "id": 6,
+    "text": "BGE-M3 is a multilingual embedding model developed by BAAI."
+  },
+  {
+    "id": 7,
+    "text": "QLoRA is a parameter-efficient fine-tuning method."
+  },
+  {
+    "id": 8,
+    "text": "MBZUAI offers advanced research opportunities in Artificial Intelligence."
+  },
+  {
+    "id": 9,
+    "text": "Cross-lingual retrieval enables users to search information in one language and retrieve documents written in another language."
+  },
+  {
+    "id": 10,
+    "text": "Hallucinations occur when a language model generates unsupported information."
+  },
+  {
+    "id": 11,
+    "text": "MBZUAI offers PhD programs in Natural Language Processing, Computer Vision and Machine Learning."
+  },
+  {
+    "id": 12,
+    "text": "Students at MBZUAI receive full scholarships, accommodation and health insurance."
+  },
+  {
+    "id": 13,
+    "text": "Code-mixed queries contain words from multiple languages in the same sentence."
+  }
 ]

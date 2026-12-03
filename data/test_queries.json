@@ -1,0 +1,38 @@
+[
+  {
+    "query": "What is RAG?",
+    "expected": "RAG stands for Retrieval Augmented Generation."
+  },
+  {
+    "query": "What is cross lingual retrieval?",
+    "expected": "Cross-lingual retrieval enables users to search information in one language and retrieve documents written in another language."
+  },
+  {
+    "query": "Do MBZUAI students receive scholarships?",
+    "expected": "Students at MBZUAI receive full scholarships, accommodation and health insurance."
+  },
+  {
+    "query": "MBZUAI students ki scholarship untunda?",
+    "expected": "Students at MBZUAI receive full scholarships, accommodation and health insurance."
+  }
+]
+{
+  "query": "What is QLoRA?",
+  "expected": "QLoRA is a parameter-efficient fine-tuning method."
+},
+{
+  "query": "QLoRA ante enti?",
+  "expected": "QLoRA is a parameter-efficient fine-tuning method."
+},
+{
+  "query": "Hallucination ante enti?",
+  "expected": "Hallucinations occur when a language model generates unsupported information."
+},
+{
+  "query": "MBZUAI lo AI research opportunities unnaya?",
+  "expected": "MBZUAI offers advanced research opportunities in Artificial Intelligence."
+},
+{
+  "query": "BGE-M3 evaru develop chesaru?",
+  "expected": "BGE-M3 is a multilingual embedding model developed by BAAI."
+}
