@@ -1,21 +1,102 @@
 Cross-Lingual RAG for Telugu-English Code-Mixed Queries
-A Retrieval-Augmented Generation (RAG) system designed for Telugu-English code-mixed question answering.
+A Retrieval-Augmented Generation (RAG) system designed to answer Telugu-English code-mixed questions using multilingual retrieval and grounded response generation.
 
-Features
-BGE-M3 Multilingual Embeddings
-FAISS Vector Database
-Ollama + Llama 3.2
-Cross-Lingual Retrieval
-Gradio Web Interface
-Evaluation Framework
+Project Overview
+This project explores how Retrieval-Augmented Generation (RAG) can improve factual accuracy for Telugu-English code-mixed queries.
+
+The system combines:
+
+BGE-M3 multilingual embeddings
+FAISS vector search
+Llama 3.2 (Ollama)
+Gradio web interface
+The goal is to retrieve relevant English knowledge and generate grounded responses for multilingual and code-mixed user queries.
+
 Architecture
-User Query ↓ BGE-M3 ↓ FAISS Retrieval ↓ Relevant Context ↓ Llama 3.2 ↓ Generated Answer
+User Query
+      │
+      ▼
+BGE-M3 Embedding Model
+      │
+      ▼
+FAISS Vector Search
+      │
+      ▼
+Top-K Retrieved Context
+      │
+      ▼
+Llama 3.2
+      │
+      ▼
+Generated Answer
+Features
+✅ Cross-Lingual Retrieval
 
+✅ Telugu-English Code-Mixed Query Support
+
+✅ FAISS Vector Database
+
+✅ Multilingual BGE-M3 Embeddings
+
+✅ Llama 3.2 Based Answer Generation
+
+✅ Gradio Web Interface
+
+✅ Retrieval Evaluation Framework
+
+✅ Explainable RAG (Retrieved Context + Generated Answer)
+
+Example Queries
+English
+What is RAG?
+What is FAISS?
+What is prompt engineering?
+Telugu-English Code-Mixed
+MBZUAI students ki scholarship untunda?
+Machine Learning ante enti?
+Cross lingual retrieval ante enti?
 Evaluation Results
 Metric	Score
 Top-1 Accuracy	75%
 Top-3 Accuracy	100%
-Tech Stack
+Key Observation
+The retriever successfully identifies relevant English documents for Telugu-English code-mixed queries.
+
+Prompt engineering significantly improved response grounding and reduced hallucinated outputs.
+
+Sample Output
+Query
+MBZUAI students ki scholarship untunda?
+Retrieved Context
+Students at MBZUAI receive full scholarships, accommodation and health insurance.
+Generated Answer
+Students at MBZUAI receive full scholarships.
+Project Structure
+CL-RAG-CodeMixed-Hallucination
+│
+├── app
+│   └── gradio_app.py
+│
+├── data
+│   ├── passages.json
+│   ├── test_queries.json
+│   └── code_mixed_queries.json
+│
+├── results
+│   ├── evaluation_results.csv
+│   ├── experiments.md
+│   └── research_notes.md
+│
+├── src
+│   ├── retriever.py
+│   ├── faiss_retriever.py
+│   ├── rag_pipeline.py
+│   ├── evaluate.py
+│   ├── evaluate_topk.py
+│   └── evaluate_and_log.py
+│
+└── README.md
+Technology Stack
 Python
 Sentence Transformers
 BGE-M3
@@ -23,5 +104,18 @@ FAISS
 Ollama
 Llama 3.2
 Gradio
+NumPy
+Research Contribution
+This work investigates:
+
+Cross-lingual information retrieval
+Telugu-English code-mixed question answering
+Retrieval-Augmented Generation (RAG)
+Hallucination mitigation through grounded retrieval
+Explainable AI systems
 Author
 Jasmin
+
+AI & NLP Research Enthusiast
+
+Target: MBZUAI PhD (Natural Language Processing)
