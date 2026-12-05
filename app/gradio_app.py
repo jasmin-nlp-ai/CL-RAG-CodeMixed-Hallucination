@@ -46,9 +46,9 @@ def answer_question(query):
     )
 
     prompt = f"""
-You are a question answering system.
+You are a helpful AI assistant.
 
-Use ONLY the retrieved context.
+Use only the retrieved context to answer.
 
 Retrieved Context:
 {context}
@@ -56,17 +56,13 @@ Retrieved Context:
 Question:
 {query}
 
-Rules:
-- Do not invent information.
-- Do not add information.
-- Only use facts explicitly stated in the context.
-- If scholarships are mentioned, answer exactly what the context says.
-- If the answer is not present, say:
-"The answer is not available in the retrieved context."
+If the information exists in the retrieved context,
+answer directly using that information.
+
+Do not refuse if the answer is clearly present.
 
 Answer:
 """
-
     response = ollama.chat(
         model="llama3.2:3b",
         messages=[
