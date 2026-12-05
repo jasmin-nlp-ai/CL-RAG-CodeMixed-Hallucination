@@ -50,5 +50,73 @@
   {
     "id": 13,
     "text": "Code-mixed queries contain words from multiple languages in the same sentence."
-  }
+  },
+  {
+    "id": 14,
+    "text": "FAISS is a vector similarity search library developed by Meta."
+  },
+  {
+    "id": 15,
+    "text": "Embeddings convert text into numerical vector representations."
+  },
+  {
+    "id": 16,
+    "text": "Transformers use self-attention mechanisms to process sequences."
+  },
+  {
+    "id": 17,
+    "text": "Prompt engineering improves the quality of LLM responses."
+  },
+{
+  "id": 18,
+  "text": "Machine Learning enables systems to learn patterns from data."
+},
+{
+  "id": 19,
+  "text": "Deep Learning uses neural networks with multiple layers."
+},
+{
+  "id": 20,
+  "text": "Attention mechanisms help models focus on relevant information."
+},
+{
+  "id": 21,
+  "text": "Natural Language Processing focuses on understanding and generating human language."
+},
+{
+  "id": 22,
+  "text": "Fine-tuning adapts a pre-trained model to a specific task."
+},
+{
+  "id": 23,
+  "text": "Vector databases store and retrieve embeddings efficiently."
+},
+{
+  "id": 24,
+  "text": "Large Language Models are trained on vast amounts of text data."
+},
+{
+  "id": 25,
+  "text": "RAG reduces hallucinations by grounding responses in retrieved knowledge."
+},
+{
+  "id": 26,
+  "text": "Prompt engineering helps guide language models toward better outputs."
+},
+{
+  "id": 27,
+  "text": "Cross-lingual retrieval allows querying in one language and retrieving in another."
+},
+{
+  "id": 28,
+  "text": "Embeddings capture semantic meaning in vector form."
+},
+{
+  "id": 29,
+  "text": "Transformer models rely on self-attention mechanisms."
+},
+{
+  "id": 30,
+  "text": "Evaluation metrics are used to measure system performance."
+}
 ]

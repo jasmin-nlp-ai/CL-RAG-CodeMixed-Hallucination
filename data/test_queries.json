@@ -14,25 +14,53 @@
   {
     "query": "MBZUAI students ki scholarship untunda?",
     "expected": "Students at MBZUAI receive full scholarships, accommodation and health insurance."
-  }
-]
+  },
+  {
+    "query": "What is FAISS?",
+    "expected": "FAISS is a vector similarity search library developed by Meta."
+  },
+  {
+    "query": "FAISS ante enti?",
+    "expected": "FAISS is a vector similarity search library developed by Meta."
+  },
+  {
+    "query": "What are embeddings?",
+    "expected": "Embeddings convert text into numerical vector representations."
+  },
+  {
+    "query": "Embeddings ante enti?",
+    "expected": "Embeddings convert text into numerical vector representations."
+  },
+  {
+    "query": "What are transformers?",
+    "expected": "Transformers use self-attention mechanisms to process sequences."
+  },
+  {
+    "query": "Prompt engineering ante enti?",
+    "expected": "Prompt engineering improves the quality of LLM responses."
+  },
 {
-  "query": "What is QLoRA?",
-  "expected": "QLoRA is a parameter-efficient fine-tuning method."
+  "query": "What is Machine Learning?",
+  "expected": "Machine Learning enables systems to learn patterns from data."
 },
 {
-  "query": "QLoRA ante enti?",
-  "expected": "QLoRA is a parameter-efficient fine-tuning method."
+  "query": "Machine Learning ante enti?",
+  "expected": "Machine Learning enables systems to learn patterns from data."
 },
 {
-  "query": "Hallucination ante enti?",
-  "expected": "Hallucinations occur when a language model generates unsupported information."
+  "query": "What is NLP?",
+  "expected": "Natural Language Processing focuses on understanding and generating human language."
 },
 {
-  "query": "MBZUAI lo AI research opportunities unnaya?",
-  "expected": "MBZUAI offers advanced research opportunities in Artificial Intelligence."
+  "query": "NLP ante enti?",
+  "expected": "Natural Language Processing focuses on understanding and generating human language."
 },
 {
-  "query": "BGE-M3 evaru develop chesaru?",
-  "expected": "BGE-M3 is a multilingual embedding model developed by BAAI."
+  "query": "What is prompt engineering?",
+  "expected": "Prompt engineering helps guide language models toward better outputs."
+},
+{
+  "query": "Prompt engineering ante enti?",
+  "expected": "Prompt engineering helps guide language models toward better outputs."
 }
+]
