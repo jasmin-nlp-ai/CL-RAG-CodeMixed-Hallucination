@@ -75,17 +75,17 @@ The project demonstrates successful retrieval across multiple Romanized and code
 
 Demo Screenshots
 Machine Learning Query
-Machine Learning Demo
+![alt text](machine_learning_demo.png-1.png)
 
 The system successfully retrieves relevant context and generates a grounded answer for a Telugu-English code-mixed query.
 
 Scholarship Query
-Scholarship Demo
+![alt text](scholarship_demo.png-1.png)
 
 The system retrieves scholarship-related information and produces evidence-based responses.
 
 Cross-Lingual Retrieval Query
-Cross-Lingual Retrieval Demo
+![alt text](cross_lingual_demo.png-2.png)
 
 The system demonstrates multilingual retrieval and grounded answer generation.
 
