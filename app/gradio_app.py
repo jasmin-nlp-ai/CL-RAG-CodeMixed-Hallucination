@@ -48,7 +48,7 @@ def answer_question(query):
     prompt = f"""
 You are a helpful AI assistant.
 
-Use only the retrieved context to answer.
+Use only the retrieved context.
 
 Retrieved Context:
 {context}
@@ -56,13 +56,16 @@ Retrieved Context:
 Question:
 {query}
 
-If the information exists in the retrieved context,
-answer directly using that information.
-
-Do not refuse if the answer is clearly present.
+Instructions:
+- Answer using information from the retrieved context.
+- Write complete sentences.
+- Explain the answer in one or two sentences.
+- Do not give one-word answers.
+- Do not invent facts.
 
 Answer:
 """
+
     response = ollama.chat(
         model="llama3.2:3b",
         messages=[
@@ -88,8 +91,12 @@ Generated Answer:
 
 demo = gr.Interface(
     fn=answer_question,
-    inputs=gr.Textbox(label="Ask a Question"),
-    outputs=gr.Textbox(label="Answer"),
+    inputs=gr.Textbox(
+        label="Ask a Question"
+    ),
+    outputs=gr.Textbox(
+        label="Answer"
+    ),
     title="Cross-Lingual RAG Demo",
     description="BGE-M3 + FAISS + Llama 3.2"
 )
