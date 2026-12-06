@@ -118,5 +118,45 @@
 {
   "id": 30,
   "text": "Evaluation metrics are used to measure system performance."
+},
+{
+  "id": 31,
+  "text": "Artificial Intelligence enables machines to perform tasks that normally require human intelligence."
+},
+{
+  "id": 32,
+  "text": "Machine Translation converts text from one language into another language."
+},
+{
+  "id": 33,
+  "text": "Computer Vision enables machines to understand and interpret visual information."
+},
+{
+  "id": 34,
+  "text": "Neural Networks are computing systems inspired by the structure of the human brain."
+},
+{
+  "id": 35,
+  "text": "Information Retrieval focuses on finding relevant information from large collections of data."
+},
+{
+  "id": 36,
+  "text": "Cross-lingual representation learning aligns semantic information across multiple languages."
+},
+{
+  "id": 37,
+  "text": "Faithfulness measures how well a generated answer is supported by retrieved evidence."
+},
+{
+  "id": 38,
+  "text": "Hallucination occurs when a language model generates information that is not supported by evidence."
+},
+{
+  "id": 39,
+  "text": "Romanized Arabic, also known as Arabizi, is Arabic written using Latin characters."
+},
+{
+  "id": 40,
+  "text": "Code-switching is the practice of alternating between two or more languages within a conversation."
 }
 ]

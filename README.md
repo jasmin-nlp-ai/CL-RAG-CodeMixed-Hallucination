@@ -1,52 +1,67 @@
-Cross-Lingual RAG for Telugu-English Code-Mixed Queries
-A Retrieval-Augmented Generation (RAG) system designed to answer Telugu-English code-mixed questions using multilingual retrieval and grounded response generation.
+Faithfulness-Grounded Cross-Lingual RAG for Code-Mixed Languages
+A research-oriented Retrieval-Augmented Generation (RAG) system designed to investigate factual grounding, hallucination mitigation, and multilingual retrieval for low-resource and code-mixed language scenarios.
 
-Project Overview
-This project investigates how Retrieval-Augmented Generation (RAG) can improve factual accuracy for Telugu-English code-mixed queries.
+This project serves as a proof-of-concept implementation supporting future research in:
 
-The system combines:
+Telugu-English (Tenglish) retrieval
+Hindi-English (Hinglish) retrieval
+Romanized Arabic (Arabizi) retrieval
+Faithfulness-aware answer generation
+Hallucination mitigation
+Trustworthy NLP systems
+Research Motivation
+Large Language Models often generate fluent but factually unsupported answers when dealing with low-resource, multilingual, and code-mixed inputs.
 
-BGE-M3 multilingual embeddings
-FAISS vector search
-Llama 3.2 via Ollama
-Gradio web interface
-The goal is to retrieve relevant English knowledge and generate grounded responses for multilingual and code-mixed user queries.
+This project investigates whether Retrieval-Augmented Generation (RAG) can improve factual grounding by retrieving evidence before response generation.
+
+The long-term objective is to develop reliable multilingual AI systems that remain faithful to evidence even when processing queries written in mixed-language and Romanized formats.
 
 System Architecture
 User Query
-    │
-    ▼
+      │
+      ▼
 BGE-M3 Embedding Model
-    │
-    ▼
+      │
+      ▼
 FAISS Vector Search
-    │
-    ▼
+      │
+      ▼
 Top-K Retrieved Context
-    │
-    ▼
-Llama 3.2
-    │
-    ▼
+      │
+      ▼
+Llama 3.2 (Ollama)
+      │
+      ▼
 Generated Answer
 Features
 ✅ Cross-Lingual Retrieval
-✅ Telugu-English Code-Mixed Query Support
+✅ Telugu-English (Tenglish) Query Support
+✅ Hindi-English (Hinglish) Query Support
+✅ Romanized Arabic (Arabizi) Query Support
 ✅ FAISS Vector Database
 ✅ Multilingual BGE-M3 Embeddings
 ✅ Llama 3.2 Based Answer Generation
 ✅ Gradio Web Interface
 ✅ Retrieval Evaluation Framework
 ✅ Explainable RAG (Retrieved Context + Generated Answer)
-Example Queries
-English Queries
+✅ Hallucination Analysis
+✅ Faithfulness-Oriented Design
+Supported Query Types
+English
 What is RAG?
 What is FAISS?
 What is prompt engineering?
-Telugu-English Code-Mixed Queries
-MBZUAI students ki scholarship untunda?
+Telugu-English (Tenglish)
 Machine Learning ante enti?
+MBZUAI students ki scholarship untunda?
 Cross lingual retrieval ante enti?
+Hindi-English (Hinglish)
+Machine Learning kya hai?
+RAG kya hai?
+FAISS kya hai?
+Romanized Arabic (Arabizi)
+shu howa artificial intelligence?
+keef machine translation works?
 Evaluation Results
 Metric	Score
 Top-1 Accuracy	75%
@@ -56,19 +71,21 @@ The retriever successfully identifies relevant English documents for Telugu-Engl
 
 Prompt engineering improved response grounding and reduced hallucinated outputs.
 
+The project demonstrates successful retrieval across multiple Romanized and code-mixed query styles.
+
 Demo Screenshots
 Machine Learning Query
-![alt text](machine_learning_demo.png.png)
+Machine Learning Demo
 
 The system successfully retrieves relevant context and generates a grounded answer for a Telugu-English code-mixed query.
 
 Scholarship Query
-![alt text](scholarship_demo.png.png)
+Scholarship Demo
 
 The system retrieves scholarship-related information and produces evidence-based responses.
 
 Cross-Lingual Retrieval Query
-![alt text](cross_lingual_demo.png-1.png)
+Cross-Lingual Retrieval Demo
 
 The system demonstrates multilingual retrieval and grounded answer generation.
 
@@ -93,12 +110,17 @@ CL-RAG-CodeMixed-Hallucination
 ├── data
 │   ├── passages.json
 │   ├── test_queries.json
-│   └── code_mixed_queries.json
+│   ├── code_mixed_queries.json
+│   ├── tenglish_fact_v1.json
+│   ├── hinglish_fact_v1.json
+│   └── arabizi_fact_v1.json
 │
 ├── results
 │   ├── evaluation_results.csv
 │   ├── experiment_2.md
-│   └── research_notes.md
+│   ├── research_notes.md
+│   ├── faithfulness_results.csv
+│   └── hallucination_results.csv
 │
 ├── src
 │   ├── retriever.py
@@ -106,7 +128,8 @@ CL-RAG-CodeMixed-Hallucination
 │   ├── rag_pipeline.py
 │   ├── evaluate.py
 │   ├── evaluate_topk.py
-│   └── evaluate_and_log.py
+│   ├── evaluate_and_log.py
+│   └── faithfulness_score.py
 │
 └── README.md
 Technology Stack
@@ -123,19 +146,29 @@ This work investigates:
 
 Cross-lingual information retrieval
 Telugu-English code-mixed question answering
+Hindi-English code-mixed question answering
+Romanized Arabic (Arabizi) retrieval
 Retrieval-Augmented Generation (RAG)
 Hallucination mitigation through grounded retrieval
-Explainable AI systems
-Future Improvements
-Increase dataset size to 100+ passages
-Expand benchmark to 100+ queries
-Improve cross-lingual answer generation
+Faithfulness-aware response generation
+Explainablerk to 100+ passages
+Expand evaluation to 100+ multilingual queries
+Implement automated faithfulness scoring
+Add hallucination detection metrics
+Evaluate on larger multilingual datasets
+Fine-tune multilingual retrieval models
 Deploy using Hugging Face Spaces
-Evaluate with advanced retrieval metrics
-Fine-tune domain-specific multilingual models
+Extend support for additional low-resource languages
 Author
 Jasmin
 
 AI & NLP Research Enthusiast
 
-Target: MBZUAI PhD (Natural Language Processing)
+Research Interests
+
+Trustworthy NLP
+Multilingual AI
+Hallucination Mitigation
+Retrieval-Augmented Generation
+Cross-Lingual Representation Learning
+Target: MBZUAI PhD in Natural Language Processing

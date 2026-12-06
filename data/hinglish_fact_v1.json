@@ -1,0 +1,22 @@
+[
+  {
+    "query": "Machine Learning kya hai?",
+    "answer": "Machine Learning enables systems to learn patterns from data."
+  },
+  {
+    "query": "RAG kya hai?",
+    "answer": "RAG stands for Retrieval Augmented Generation."
+  },
+  {
+    "query": "FAISS kya hai?",
+    "answer": "FAISS is a vector similarity search library developed by Meta."
+  },
+  {
+    "query": "Prompt engineering kya hai?",
+    "answer": "Prompt engineering improves the quality of LLM responses."
+  },
+  {
+    "query": "Cross lingual retrieval kya hai?",
+    "answer": "Cross-lingual retrieval allows querying in one language and retrieving in another language."
+  }
+]
