@@ -52,7 +52,8 @@ Hallucination Analysis
       ▼
 Final Response
 ```
-```
+
+---
 
 # QLoRA Extension Workflow
 
@@ -71,8 +72,6 @@ Parameter-Efficient Fine-Tuning
       ▼
 Multilingual Adaptation Experiment
 ```
-
-
 
 ---
 
@@ -106,15 +105,13 @@ Multilingual Adaptation Experiment
 
 ✅ Multilingual Benchmarking
 
-✅ LoRA / PEFT Fine-Tuning Exploration
-
-✅ Multilingual Instruction Dataset for Adaptation Experiments
-
 ✅ LoRA / QLoRA-Based Parameter-Efficient Fine-Tuning Exploration
 
 ✅ Multilingual Instruction Dataset Construction (120 Examples)
 
 ✅ GPU-Based Fine-Tuning Environment (Tesla T4)
+
+---
 
 # Supported Query Types
 
@@ -154,7 +151,7 @@ keef machine translation works?
 # Evaluation Results
 
 | Metric | Score |
-|----------|----------|
+|----------|-----------|
 | Top-1 Accuracy | 75% |
 | Top-3 Accuracy | 100% |
 
@@ -175,7 +172,7 @@ keef machine translation works?
 
 ## Telugu-English (Tenglish) Query
 
-![alt text](scholarship_demo.png)
+![Scholarship Demo](assets/scholarship_demo.png)
 
 **Query**
 
@@ -191,7 +188,7 @@ The system successfully retrieves relevant English knowledge and generates a gro
 
 ## Hindi-English (Hinglish) Query
 
-![alt text](hinglish_demo.png)
+![Hinglish Demo](assets/hinglish_demo.png)
 
 **Query**
 
@@ -207,7 +204,7 @@ The system successfully aligns Hindi-English code-mixed queries with English kno
 
 ## Cross-Lingual Retrieval Query
 
-![alt text](cross_lingual_demo.png)
+![Cross-Lingual Demo](assets/cross_lingual_demo.png)
 
 **Query**
 
@@ -327,13 +324,12 @@ CL-RAG-CodeMixed-Hallucination
 │   ├── multilingual_benchmark.py
 │   ├── multilingual_evaluate.py
 │   ├── build_qlora_dataset.py
-│   ├── qlora_train.py
-│   └── qlora_inference.py
 │
 ├── README.md
 ├── requirements.txt
 ├── LICENSE
 └── .gitignore
+```
 
 ---
 
@@ -354,11 +350,11 @@ CL-RAG-CodeMixed-Hallucination
 
 ### Fine-Tuning & Adaptation
 
-- PEFT
-- LoRA
+- PEFT (Parameter-Efficient Fine-Tuning)
+- LoRA (Low-Rank Adaptation)
 - QLoRA Workflow Exploration
-- Transformers
-- TRL
+- Hugging Face Transformers
+- TRL (Transformer Reinforcement Learning Library)
 
 ### User Interface
 
@@ -385,34 +381,40 @@ This work investigates:
 - Faithfulness-aware response generation
 - Explainable AI systems
 - Trustworthy multilingual NLP
+- Parameter-efficient multilingual model adaptation using LoRA/PEFT workflows
 
+---
 
 # LoRA / QLoRA Exploration
 
 As an extension of the core Cross-Lingual RAG framework, a parameter-efficient fine-tuning workflow was explored using LoRA adapters, PEFT, TinyLlama-1.1B, and Tesla T4 GPUs.
 
-### QLoRA Experiment Setup
+## QLoRA Experiment Setup
 
 - Model: TinyLlama-1.1B-Chat
 - Framework: PEFT
 - Hardware: Tesla T4 GPU
 - Dataset Size: 120 multilingual examples
-- Languages:
-  - English
-  - Telugu-English (Tenglish)
-  - Hindi-English (Hinglish)
-  - Romanized Arabic (Arabizi)
 
-### LoRA Configuration
+### Languages
+
+- English
+- Telugu-English (Tenglish)
+- Hindi-English (Hinglish)
+- Romanized Arabic (Arabizi)
+
+## LoRA Configuration
 
 - Rank (r): 16
 - Alpha: 32
 - Dropout: 0.05
-- Target Modules:
-  - q_proj
-  - v_proj
 
-### Adapter Statistics
+### Target Modules
+
+- q_proj
+- v_proj
+
+## Adapter Statistics
 
 | Metric | Value |
 |----------|-----------|
@@ -420,14 +422,14 @@ As an extension of the core Cross-Lingual RAG framework, a parameter-efficient f
 | Total Parameters | 1,102,301,184 |
 | Trainable Percentage | 0.2044% |
 
-### Outcomes
+## Outcomes
 
-- Successfully configured a parameter-efficient fine-tuning workflow using LoRA adapters.
-- Built a multilingual instruction dataset for fine-tuning experiments.
-- Validated GPU-based adapter training on Tesla T4 hardware.
-- Explored multilingual adaptation for English, Tenglish, Hinglish, and Arabizi query styles.
+- Successfully configured a parameter-efficient fine-tuning workflow using LoRA adapters
+- Built a multilingual instruction dataset for adaptation experiments
+- Validated GPU-based adapter training on Tesla T4 hardware
+- Explored multilingual adaptation for English, Tenglish, Hinglish, and Arabizi query styles
 
-### Research Note
+## Research Note
 
 The LoRA experiment served as a proof-of-concept study for efficient multilingual model adaptation. Larger datasets and extended training runs remain future work.
 
@@ -435,11 +437,12 @@ The LoRA experiment served as a proof-of-concept study for efficient multilingua
 
 # Future Work
 
-- Expand benchmark to 100+ passages
-- Expand evaluation to 100+ multilingual queries
-- Implement automated faithfulness scoring
-- Add hallucination detection metrics
-- Evaluate on larger multilingual datasets
+- Expand benchmark to 1000+ passages
+- Expand evaluation to 1000+ multilingual queries
+- Automated faithfulness scoring
+- Hallucination detection metrics
+- Larger multilingual alignment experiments
+- Full-scale LoRA / QLoRA training and evaluation
 - Fine-tune multilingual retrieval models
 - Deploy using Hugging Face Spaces
 - Improve Arabizi retrieval alignment
@@ -459,3 +462,4 @@ AI & NLP Research Enthusiast
 - Hallucination Mitigation
 - Retrieval-Augmented Generation
 - Cross-Lingual Representation Learning
+- Parameter-Efficient Fine-Tuning
