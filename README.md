@@ -89,6 +89,18 @@ Cross-Lingual Retrieval Query
 
 The system demonstrates multilingual retrieval and grounded answer generation.
 
+Hindi-English (Hinglish) Query
+![alt text](hinglish_demo.png.png)
+
+Query
+
+Machine Learning kya hai?
+Result
+
+The system successfully aligns Hindi-English code-mixed queries with English knowledge sources and generates grounded responses.
+
+
+
 Sample Output
 Query
 MBZUAI students ki scholarship untunda?
@@ -103,9 +115,10 @@ CL-RAG-CodeMixed-Hallucination
 │   └── gradio_app.py
 │
 ├── assets
-│   ├── machine_learning_demo.png
-│   ├── scholarship_demo.png
-│   └── cross_lingual_demo.png
+│   ├── cross_lingual_demo.png.png
+│   ├── hinglish_demo.png.png
+│   ├── machine_learning_demo.png.png
+│   └── scholarship_demo.png.png
 │
 ├── data
 │   ├── passages.json
@@ -113,14 +126,31 @@ CL-RAG-CodeMixed-Hallucination
 │   ├── code_mixed_queries.json
 │   ├── tenglish_fact_v1.json
 │   ├── hinglish_fact_v1.json
-│   └── arabizi_fact_v1.json
+│   ├── arabizi_fact_v1.json
+│   └── .gitkeep
+│
+├── models
+│
+├── notebooks
+│
+├── paper
+│   ├── abstract.md
+│   ├── introduction.md
+│   ├── literature_review.md
+│   ├── methodology.md
+│   ├── implementation.md
+│   ├── results.md
+│   ├── conclusion.md
+│   └── final_research_summary.md
 │
 ├── results
+│   ├── arabizi_analysis.md
 │   ├── evaluation_results.csv
 │   ├── experiment_2.md
-│   ├── research_notes.md
 │   ├── faithfulness_results.csv
-│   └── hallucination_results.csv
+│   ├── hallucination_results.csv
+│   ├── language_benchmark.md
+│   └── research_notes.md
 │
 ├── src
 │   ├── retriever.py
@@ -129,9 +159,15 @@ CL-RAG-CodeMixed-Hallucination
 │   ├── evaluate.py
 │   ├── evaluate_topk.py
 │   ├── evaluate_and_log.py
-│   └── faithfulness_score.py
+│   ├── faithfulness_score.py
+│   ├── generate_queries.py
+│   ├── multilingual_benchmark.py
+│   └── multilingual_evaluate.py
 │
-└── README.md
+├── README.md
+├── requirements.txt
+├── LICENSE
+└── .gitignore
 Technology Stack
 Python
 Sentence Transformers
