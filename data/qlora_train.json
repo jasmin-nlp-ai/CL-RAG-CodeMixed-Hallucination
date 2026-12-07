@@ -1,0 +1,602 @@
+[
+  {
+    "instruction": "What is: MBZUAI?",
+    "input": "",
+    "output": "MBZUAI is the world's first graduate-level AI university located in Abu Dhabi."
+  },
+  {
+    "instruction": "What is: Chandrayaan-3 was launched on 14 July 2023 by ISRO.?",
+    "input": "",
+    "output": "Chandrayaan-3 was launched on 14 July 2023 by ISRO."
+  },
+  {
+    "instruction": "What is: Andhra University?",
+    "input": "",
+    "output": "Andhra University is located in Visakhapatnam."
+  },
+  {
+    "instruction": "What is: RAG stands for Retrieval Augmented Generation.?",
+    "input": "",
+    "output": "RAG stands for Retrieval Augmented Generation."
+  },
+  {
+    "instruction": "What is: Large Language Models can hallucinate when factual evidence?",
+    "input": "",
+    "output": "Large Language Models can hallucinate when factual evidence is missing."
+  },
+  {
+    "instruction": "What is: BGE-M3?",
+    "input": "",
+    "output": "BGE-M3 is a multilingual embedding model developed by BAAI."
+  },
+  {
+    "instruction": "What is: QLoRA?",
+    "input": "",
+    "output": "QLoRA is a parameter-efficient fine-tuning method."
+  },
+  {
+    "instruction": "What is: MBZUAI offers advanced research opportunities in Artificial Intelligence.?",
+    "input": "",
+    "output": "MBZUAI offers advanced research opportunities in Artificial Intelligence."
+  },
+  {
+    "instruction": "What is: Cross-lingual retrieval enables users to search information in one language and retrieve documents written in another language.?",
+    "input": "",
+    "output": "Cross-lingual retrieval enables users to search information in one language and retrieve documents written in another language."
+  },
+  {
+    "instruction": "What is: Hallucinations occur when a language model generates unsupported information.?",
+    "input": "",
+    "output": "Hallucinations occur when a language model generates unsupported information."
+  },
+  {
+    "instruction": "What is: MBZUAI offers PhD programs in Natural Language Processing, Computer Vision and Machine Learning.?",
+    "input": "",
+    "output": "MBZUAI offers PhD programs in Natural Language Processing, Computer Vision and Machine Learning."
+  },
+  {
+    "instruction": "What is: Students at MBZUAI receive full scholarships, accommodation and health insurance.?",
+    "input": "",
+    "output": "Students at MBZUAI receive full scholarships, accommodation and health insurance."
+  },
+  {
+    "instruction": "What is: Code-mixed queries contain words from multiple languages in the same sentence.?",
+    "input": "",
+    "output": "Code-mixed queries contain words from multiple languages in the same sentence."
+  },
+  {
+    "instruction": "What is: FAISS?",
+    "input": "",
+    "output": "FAISS is a vector similarity search library developed by Meta."
+  },
+  {
+    "instruction": "What is: Embeddings convert text into numerical vector representations.?",
+    "input": "",
+    "output": "Embeddings convert text into numerical vector representations."
+  },
+  {
+    "instruction": "What is: Transformers use self-attention mechanisms to process sequences.?",
+    "input": "",
+    "output": "Transformers use self-attention mechanisms to process sequences."
+  },
+  {
+    "instruction": "What is: Prompt engineering improves the quality of LLM responses.?",
+    "input": "",
+    "output": "Prompt engineering improves the quality of LLM responses."
+  },
+  {
+    "instruction": "What is: Machine Learning enables systems to learn patterns from data.?",
+    "input": "",
+    "output": "Machine Learning enables systems to learn patterns from data."
+  },
+  {
+    "instruction": "What is: Deep Learning uses neural networks with multiple layers.?",
+    "input": "",
+    "output": "Deep Learning uses neural networks with multiple layers."
+  },
+  {
+    "instruction": "What is: Attention mechanisms help models focus on relevant information.?",
+    "input": "",
+    "output": "Attention mechanisms help models focus on relevant information."
+  },
+  {
+    "instruction": "What is: Natural Language Processing focuses on understanding and generating human language.?",
+    "input": "",
+    "output": "Natural Language Processing focuses on understanding and generating human language."
+  },
+  {
+    "instruction": "What is: Fine-tuning adapts a pre-trained model to a specific task.?",
+    "input": "",
+    "output": "Fine-tuning adapts a pre-trained model to a specific task."
+  },
+  {
+    "instruction": "What is: Vector databases store and retrieve embeddings efficiently.?",
+    "input": "",
+    "output": "Vector databases store and retrieve embeddings efficiently."
+  },
+  {
+    "instruction": "What is: Large Language Models are trained on vast amounts of text data.?",
+    "input": "",
+    "output": "Large Language Models are trained on vast amounts of text data."
+  },
+  {
+    "instruction": "What is: RAG reduces hallucinations by grounding responses in retrieved knowledge.?",
+    "input": "",
+    "output": "RAG reduces hallucinations by grounding responses in retrieved knowledge."
+  },
+  {
+    "instruction": "What is: Prompt engineering helps guide language models toward better outputs.?",
+    "input": "",
+    "output": "Prompt engineering helps guide language models toward better outputs."
+  },
+  {
+    "instruction": "What is: Cross-lingual retrieval allows querying in one language and retrieving in another.?",
+    "input": "",
+    "output": "Cross-lingual retrieval allows querying in one language and retrieving in another."
+  },
+  {
+    "instruction": "What is: Embeddings capture semantic meaning in vector form.?",
+    "input": "",
+    "output": "Embeddings capture semantic meaning in vector form."
+  },
+  {
+    "instruction": "What is: Transformer models rely on self-attention mechanisms.?",
+    "input": "",
+    "output": "Transformer models rely on self-attention mechanisms."
+  },
+  {
+    "instruction": "What is: Evaluation metrics are used to measure system performance.?",
+    "input": "",
+    "output": "Evaluation metrics are used to measure system performance."
+  },
+  {
+    "instruction": "What is: Artificial Intelligence enables machines to perform tasks that normally require human intelligence.?",
+    "input": "",
+    "output": "Artificial Intelligence enables machines to perform tasks that normally require human intelligence."
+  },
+  {
+    "instruction": "What is: Machine Translation converts text from one language into another language.?",
+    "input": "",
+    "output": "Machine Translation converts text from one language into another language."
+  },
+  {
+    "instruction": "What is: Computer Vision enables machines to understand and interpret visual information.?",
+    "input": "",
+    "output": "Computer Vision enables machines to understand and interpret visual information."
+  },
+  {
+    "instruction": "What is: Neural Networks are computing systems inspired by the structure of the human brain.?",
+    "input": "",
+    "output": "Neural Networks are computing systems inspired by the structure of the human brain."
+  },
+  {
+    "instruction": "What is: Information Retrieval focuses on finding relevant information from large collections of data.?",
+    "input": "",
+    "output": "Information Retrieval focuses on finding relevant information from large collections of data."
+  },
+  {
+    "instruction": "What is: Cross-lingual representation learning aligns semantic information across multiple languages.?",
+    "input": "",
+    "output": "Cross-lingual representation learning aligns semantic information across multiple languages."
+  },
+  {
+    "instruction": "What is: Faithfulness measures how well a generated answer?",
+    "input": "",
+    "output": "Faithfulness measures how well a generated answer is supported by retrieved evidence."
+  },
+  {
+    "instruction": "What is: Hallucination occurs when a language model generates information that?",
+    "input": "",
+    "output": "Hallucination occurs when a language model generates information that is not supported by evidence."
+  },
+  {
+    "instruction": "What is: Romanized Arabic, also known as Arabizi,?",
+    "input": "",
+    "output": "Romanized Arabic, also known as Arabizi, is Arabic written using Latin characters."
+  },
+  {
+    "instruction": "What is: Code-switching?",
+    "input": "",
+    "output": "Code-switching is the practice of alternating between two or more languages within a conversation."
+  },
+  {
+    "instruction": "MBZUAI ante enti?",
+    "input": "",
+    "output": "MBZUAI is the world's first graduate-level AI university located in Abu Dhabi."
+  },
+  {
+    "instruction": "Chandrayaan-3 was launched on 14 July 2023 by ISRO. ante enti?",
+    "input": "",
+    "output": "Chandrayaan-3 was launched on 14 July 2023 by ISRO."
+  },
+  {
+    "instruction": "Andhra University ante enti?",
+    "input": "",
+    "output": "Andhra University is located in Visakhapatnam."
+  },
+  {
+    "instruction": "RAG stands for Retrieval Augmented Generation. ante enti?",
+    "input": "",
+    "output": "RAG stands for Retrieval Augmented Generation."
+  },
+  {
+    "instruction": "Large Language Models can hallucinate when factual evidence ante enti?",
+    "input": "",
+    "output": "Large Language Models can hallucinate when factual evidence is missing."
+  },
+  {
+    "instruction": "BGE-M3 ante enti?",
+    "input": "",
+    "output": "BGE-M3 is a multilingual embedding model developed by BAAI."
+  },
+  {
+    "instruction": "QLoRA ante enti?",
+    "input": "",
+    "output": "QLoRA is a parameter-efficient fine-tuning method."
+  },
+  {
+    "instruction": "MBZUAI offers advanced research opportunities in Artificial Intelligence. ante enti?",
+    "input": "",
+    "output": "MBZUAI offers advanced research opportunities in Artificial Intelligence."
+  },
+  {
+    "instruction": "Cross-lingual retrieval enables users to search information in one language and retrieve documents written in another language. ante enti?",
+    "input": "",
+    "output": "Cross-lingual retrieval enables users to search information in one language and retrieve documents written in another language."
+  },
+  {
+    "instruction": "Hallucinations occur when a language model generates unsupported information. ante enti?",
+    "input": "",
+    "output": "Hallucinations occur when a language model generates unsupported information."
+  },
+  {
+    "instruction": "MBZUAI offers PhD programs in Natural Language Processing, Computer Vision and Machine Learning. ante enti?",
+    "input": "",
+    "output": "MBZUAI offers PhD programs in Natural Language Processing, Computer Vision and Machine Learning."
+  },
+  {
+    "instruction": "Students at MBZUAI receive full scholarships, accommodation and health insurance. ante enti?",
+    "input": "",
+    "output": "Students at MBZUAI receive full scholarships, accommodation and health insurance."
+  },
+  {
+    "instruction": "Code-mixed queries contain words from multiple languages in the same sentence. ante enti?",
+    "input": "",
+    "output": "Code-mixed queries contain words from multiple languages in the same sentence."
+  },
+  {
+    "instruction": "FAISS ante enti?",
+    "input": "",
+    "output": "FAISS is a vector similarity search library developed by Meta."
+  },
+  {
+    "instruction": "Embeddings convert text into numerical vector representations. ante enti?",
+    "input": "",
+    "output": "Embeddings convert text into numerical vector representations."
+  },
+  {
+    "instruction": "Transformers use self-attention mechanisms to process sequences. ante enti?",
+    "input": "",
+    "output": "Transformers use self-attention mechanisms to process sequences."
+  },
+  {
+    "instruction": "Prompt engineering improves the quality of LLM responses. ante enti?",
+    "input": "",
+    "output": "Prompt engineering improves the quality of LLM responses."
+  },
+  {
+    "instruction": "Machine Learning enables systems to learn patterns from data. ante enti?",
+    "input": "",
+    "output": "Machine Learning enables systems to learn patterns from data."
+  },
+  {
+    "instruction": "Deep Learning uses neural networks with multiple layers. ante enti?",
+    "input": "",
+    "output": "Deep Learning uses neural networks with multiple layers."
+  },
+  {
+    "instruction": "Attention mechanisms help models focus on relevant information. ante enti?",
+    "input": "",
+    "output": "Attention mechanisms help models focus on relevant information."
+  },
+  {
+    "instruction": "Natural Language Processing focuses on understanding and generating human language. ante enti?",
+    "input": "",
+    "output": "Natural Language Processing focuses on understanding and generating human language."
+  },
+  {
+    "instruction": "Fine-tuning adapts a pre-trained model to a specific task. ante enti?",
+    "input": "",
+    "output": "Fine-tuning adapts a pre-trained model to a specific task."
+  },
+  {
+    "instruction": "Vector databases store and retrieve embeddings efficiently. ante enti?",
+    "input": "",
+    "output": "Vector databases store and retrieve embeddings efficiently."
+  },
+  {
+    "instruction": "Large Language Models are trained on vast amounts of text data. ante enti?",
+    "input": "",
+    "output": "Large Language Models are trained on vast amounts of text data."
+  },
+  {
+    "instruction": "RAG reduces hallucinations by grounding responses in retrieved knowledge. ante enti?",
+    "input": "",
+    "output": "RAG reduces hallucinations by grounding responses in retrieved knowledge."
+  },
+  {
+    "instruction": "Prompt engineering helps guide language models toward better outputs. ante enti?",
+    "input": "",
+    "output": "Prompt engineering helps guide language models toward better outputs."
+  },
+  {
+    "instruction": "Cross-lingual retrieval allows querying in one language and retrieving in another. ante enti?",
+    "input": "",
+    "output": "Cross-lingual retrieval allows querying in one language and retrieving in another."
+  },
+  {
+    "instruction": "Embeddings capture semantic meaning in vector form. ante enti?",
+    "input": "",
+    "output": "Embeddings capture semantic meaning in vector form."
+  },
+  {
+    "instruction": "Transformer models rely on self-attention mechanisms. ante enti?",
+    "input": "",
+    "output": "Transformer models rely on self-attention mechanisms."
+  },
+  {
+    "instruction": "Evaluation metrics are used to measure system performance. ante enti?",
+    "input": "",
+    "output": "Evaluation metrics are used to measure system performance."
+  },
+  {
+    "instruction": "Artificial Intelligence enables machines to perform tasks that normally require human intelligence. ante enti?",
+    "input": "",
+    "output": "Artificial Intelligence enables machines to perform tasks that normally require human intelligence."
+  },
+  {
+    "instruction": "Machine Translation converts text from one language into another language. ante enti?",
+    "input": "",
+    "output": "Machine Translation converts text from one language into another language."
+  },
+  {
+    "instruction": "Computer Vision enables machines to understand and interpret visual information. ante enti?",
+    "input": "",
+    "output": "Computer Vision enables machines to understand and interpret visual information."
+  },
+  {
+    "instruction": "Neural Networks are computing systems inspired by the structure of the human brain. ante enti?",
+    "input": "",
+    "output": "Neural Networks are computing systems inspired by the structure of the human brain."
+  },
+  {
+    "instruction": "Information Retrieval focuses on finding relevant information from large collections of data. ante enti?",
+    "input": "",
+    "output": "Information Retrieval focuses on finding relevant information from large collections of data."
+  },
+  {
+    "instruction": "Cross-lingual representation learning aligns semantic information across multiple languages. ante enti?",
+    "input": "",
+    "output": "Cross-lingual representation learning aligns semantic information across multiple languages."
+  },
+  {
+    "instruction": "Faithfulness measures how well a generated answer ante enti?",
+    "input": "",
+    "output": "Faithfulness measures how well a generated answer is supported by retrieved evidence."
+  },
+  {
+    "instruction": "Hallucination occurs when a language model generates information that ante enti?",
+    "input": "",
+    "output": "Hallucination occurs when a language model generates information that is not supported by evidence."
+  },
+  {
+    "instruction": "Romanized Arabic, also known as Arabizi, ante enti?",
+    "input": "",
+    "output": "Romanized Arabic, also known as Arabizi, is Arabic written using Latin characters."
+  },
+  {
+    "instruction": "Code-switching ante enti?",
+    "input": "",
+    "output": "Code-switching is the practice of alternating between two or more languages within a conversation."
+  },
+  {
+    "instruction": "MBZUAI kya hai?",
+    "input": "",
+    "output": "MBZUAI is the world's first graduate-level AI university located in Abu Dhabi."
+  },
+  {
+    "instruction": "Chandrayaan-3 was launched on 14 July 2023 by ISRO. kya hai?",
+    "input": "",
+    "output": "Chandrayaan-3 was launched on 14 July 2023 by ISRO."
+  },
+  {
+    "instruction": "Andhra University kya hai?",
+    "input": "",
+    "output": "Andhra University is located in Visakhapatnam."
+  },
+  {
+    "instruction": "RAG stands for Retrieval Augmented Generation. kya hai?",
+    "input": "",
+    "output": "RAG stands for Retrieval Augmented Generation."
+  },
+  {
+    "instruction": "Large Language Models can hallucinate when factual evidence kya hai?",
+    "input": "",
+    "output": "Large Language Models can hallucinate when factual evidence is missing."
+  },
+  {
+    "instruction": "BGE-M3 kya hai?",
+    "input": "",
+    "output": "BGE-M3 is a multilingual embedding model developed by BAAI."
+  },
+  {
+    "instruction": "QLoRA kya hai?",
+    "input": "",
+    "output": "QLoRA is a parameter-efficient fine-tuning method."
+  },
+  {
+    "instruction": "MBZUAI offers advanced research opportunities in Artificial Intelligence. kya hai?",
+    "input": "",
+    "output": "MBZUAI offers advanced research opportunities in Artificial Intelligence."
+  },
+  {
+    "instruction": "Cross-lingual retrieval enables users to search information in one language and retrieve documents written in another language. kya hai?",
+    "input": "",
+    "output": "Cross-lingual retrieval enables users to search information in one language and retrieve documents written in another language."
+  },
+  {
+    "instruction": "Hallucinations occur when a language model generates unsupported information. kya hai?",
+    "input": "",
+    "output": "Hallucinations occur when a language model generates unsupported information."
+  },
+  {
+    "instruction": "MBZUAI offers PhD programs in Natural Language Processing, Computer Vision and Machine Learning. kya hai?",
+    "input": "",
+    "output": "MBZUAI offers PhD programs in Natural Language Processing, Computer Vision and Machine Learning."
+  },
+  {
+    "instruction": "Students at MBZUAI receive full scholarships, accommodation and health insurance. kya hai?",
+    "input": "",
+    "output": "Students at MBZUAI receive full scholarships, accommodation and health insurance."
+  },
+  {
+    "instruction": "Code-mixed queries contain words from multiple languages in the same sentence. kya hai?",
+    "input": "",
+    "output": "Code-mixed queries contain words from multiple languages in the same sentence."
+  },
+  {
+    "instruction": "FAISS kya hai?",
+    "input": "",
+    "output": "FAISS is a vector similarity search library developed by Meta."
+  },
+  {
+    "instruction": "Embeddings convert text into numerical vector representations. kya hai?",
+    "input": "",
+    "output": "Embeddings convert text into numerical vector representations."
+  },
+  {
+    "instruction": "Transformers use self-attention mechanisms to process sequences. kya hai?",
+    "input": "",
+    "output": "Transformers use self-attention mechanisms to process sequences."
+  },
+  {
+    "instruction": "Prompt engineering improves the quality of LLM responses. kya hai?",
+    "input": "",
+    "output": "Prompt engineering improves the quality of LLM responses."
+  },
+  {
+    "instruction": "Machine Learning enables systems to learn patterns from data. kya hai?",
+    "input": "",
+    "output": "Machine Learning enables systems to learn patterns from data."
+  },
+  {
+    "instruction": "Deep Learning uses neural networks with multiple layers. kya hai?",
+    "input": "",
+    "output": "Deep Learning uses neural networks with multiple layers."
+  },
+  {
+    "instruction": "Attention mechanisms help models focus on relevant information. kya hai?",
+    "input": "",
+    "output": "Attention mechanisms help models focus on relevant information."
+  },
+  {
+    "instruction": "Natural Language Processing focuses on understanding and generating human language. kya hai?",
+    "input": "",
+    "output": "Natural Language Processing focuses on understanding and generating human language."
+  },
+  {
+    "instruction": "Fine-tuning adapts a pre-trained model to a specific task. kya hai?",
+    "input": "",
+    "output": "Fine-tuning adapts a pre-trained model to a specific task."
+  },
+  {
+    "instruction": "Vector databases store and retrieve embeddings efficiently. kya hai?",
+    "input": "",
+    "output": "Vector databases store and retrieve embeddings efficiently."
+  },
+  {
+    "instruction": "Large Language Models are trained on vast amounts of text data. kya hai?",
+    "input": "",
+    "output": "Large Language Models are trained on vast amounts of text data."
+  },
+  {
+    "instruction": "RAG reduces hallucinations by grounding responses in retrieved knowledge. kya hai?",
+    "input": "",
+    "output": "RAG reduces hallucinations by grounding responses in retrieved knowledge."
+  },
+  {
+    "instruction": "Prompt engineering helps guide language models toward better outputs. kya hai?",
+    "input": "",
+    "output": "Prompt engineering helps guide language models toward better outputs."
+  },
+  {
+    "instruction": "Cross-lingual retrieval allows querying in one language and retrieving in another. kya hai?",
+    "input": "",
+    "output": "Cross-lingual retrieval allows querying in one language and retrieving in another."
+  },
+  {
+    "instruction": "Embeddings capture semantic meaning in vector form. kya hai?",
+    "input": "",
+    "output": "Embeddings capture semantic meaning in vector form."
+  },
+  {
+    "instruction": "Transformer models rely on self-attention mechanisms. kya hai?",
+    "input": "",
+    "output": "Transformer models rely on self-attention mechanisms."
+  },
+  {
+    "instruction": "Evaluation metrics are used to measure system performance. kya hai?",
+    "input": "",
+    "output": "Evaluation metrics are used to measure system performance."
+  },
+  {
+    "instruction": "Artificial Intelligence enables machines to perform tasks that normally require human intelligence. kya hai?",
+    "input": "",
+    "output": "Artificial Intelligence enables machines to perform tasks that normally require human intelligence."
+  },
+  {
+    "instruction": "Machine Translation converts text from one language into another language. kya hai?",
+    "input": "",
+    "output": "Machine Translation converts text from one language into another language."
+  },
+  {
+    "instruction": "Computer Vision enables machines to understand and interpret visual information. kya hai?",
+    "input": "",
+    "output": "Computer Vision enables machines to understand and interpret visual information."
+  },
+  {
+    "instruction": "Neural Networks are computing systems inspired by the structure of the human brain. kya hai?",
+    "input": "",
+    "output": "Neural Networks are computing systems inspired by the structure of the human brain."
+  },
+  {
+    "instruction": "Information Retrieval focuses on finding relevant information from large collections of data. kya hai?",
+    "input": "",
+    "output": "Information Retrieval focuses on finding relevant information from large collections of data."
+  },
+  {
+    "instruction": "Cross-lingual representation learning aligns semantic information across multiple languages. kya hai?",
+    "input": "",
+    "output": "Cross-lingual representation learning aligns semantic information across multiple languages."
+  },
+  {
+    "instruction": "Faithfulness measures how well a generated answer kya hai?",
+    "input": "",
+    "output": "Faithfulness measures how well a generated answer is supported by retrieved evidence."
+  },
+  {
+    "instruction": "Hallucination occurs when a language model generates information that kya hai?",
+    "input": "",
+    "output": "Hallucination occurs when a language model generates information that is not supported by evidence."
+  },
+  {
+    "instruction": "Romanized Arabic, also known as Arabizi, kya hai?",
+    "input": "",
+    "output": "Romanized Arabic, also known as Arabizi, is Arabic written using Latin characters."
+  },
+  {
+    "instruction": "Code-switching kya hai?",
+    "input": "",
+    "output": "Code-switching is the practice of alternating between two or more languages within a conversation."
+  }
+]
