@@ -336,7 +336,7 @@ This work investigates:
 
 # Author
 
-**Jasmin**
+**Thaminah Jasmin**
 
 AI & NLP Research Enthusiast
 
