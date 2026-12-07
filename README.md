@@ -1,6 +1,6 @@
-# Faithfulness-Grounded Cross-Lingual RAG for Code-Mixed Languages
+# Faithfulness-Grounded Cross-Lingual RAG and Parameter-Efficient Fine-Tuning for Code-Mixed Languages
 
-A research-oriented Retrieval-Augmented Generation (RAG) system designed to investigate factual grounding, hallucination mitigation, and multilingual retrieval for low-resource and code-mixed language scenarios.
+A research-oriented Cross-Lingual Retrieval-Augmented Generation (RAG) and Parameter-Efficient Fine-Tuning framework designed to investigate factual grounding, hallucination mitigation, multilingual retrieval, and scalable adaptation for low-resource and code-mixed language scenarios.
 
 This project serves as a proof-of-concept implementation supporting future research in:
 
@@ -29,7 +29,7 @@ The long-term objective is to develop reliable multilingual AI systems that rema
 User Query
       │
       ▼
-BGE-M3 Embedding Model
+BGE-M3 Multilingual Embedding Model
       │
       ▼
 FAISS Vector Search
@@ -42,7 +42,37 @@ Llama 3.2 (Ollama)
       │
       ▼
 Generated Answer
+      │
+      ▼
+Faithfulness Evaluation
+      │
+      ▼
+Hallucination Analysis
+      │
+      ▼
+Final Response
 ```
+```
+
+# QLoRA Extension Workflow
+
+```text
+Multilingual Instruction Dataset
+      │
+      ▼
+TinyLlama-1.1B
+      │
+      ▼
+LoRA Adapter Configuration
+      │
+      ▼
+Parameter-Efficient Fine-Tuning
+      │
+      ▼
+Multilingual Adaptation Experiment
+```
+
+
 
 ---
 
@@ -68,11 +98,23 @@ Generated Answer
 
 ✅ Explainable RAG (Retrieved Context + Generated Answer)
 
+✅ Faithfulness Evaluation
+
 ✅ Hallucination Analysis
 
-✅ Faithfulness-Oriented Design
+✅ Unsupported Query Detection
 
----
+✅ Multilingual Benchmarking
+
+✅ LoRA / PEFT Fine-Tuning Exploration
+
+✅ Multilingual Instruction Dataset for Adaptation Experiments
+
+✅ LoRA / QLoRA-Based Parameter-Efficient Fine-Tuning Exploration
+
+✅ Multilingual Instruction Dataset Construction (120 Examples)
+
+✅ GPU-Based Fine-Tuning Environment (Tesla T4)
 
 # Supported Query Types
 
@@ -235,10 +277,10 @@ CL-RAG-CodeMixed-Hallucination
 │   └── gradio_app.py
 │
 ├── assets
-│   ├── cross_lingual_demo.png.png
-│   ├── hinglish_demo.png.png
-│   ├── machine_learning_demo.png.png
-│   └── scholarship_demo.png.png
+│   ├── cross_lingual_demo.png
+│   ├── hinglish_demo.png
+│   ├── machine_learning_demo.png
+│   └── scholarship_demo.png
 │
 ├── data
 │   ├── passages.json
@@ -247,7 +289,7 @@ CL-RAG-CodeMixed-Hallucination
 │   ├── tenglish_fact_v1.json
 │   ├── hinglish_fact_v1.json
 │   ├── arabizi_fact_v1.json
-│   └── .gitkeep
+│   └── qlora_train.json
 │
 ├── models
 │
@@ -270,7 +312,8 @@ CL-RAG-CodeMixed-Hallucination
 │   ├── faithfulness_results.csv
 │   ├── hallucination_results.csv
 │   ├── language_benchmark.md
-│   └── research_notes.md
+│   ├── research_notes.md
+│   └── qlora_experiment.md
 │
 ├── src
 │   ├── retriever.py
@@ -282,26 +325,50 @@ CL-RAG-CodeMixed-Hallucination
 │   ├── faithfulness_score.py
 │   ├── generate_queries.py
 │   ├── multilingual_benchmark.py
-│   └── multilingual_evaluate.py
+│   ├── multilingual_evaluate.py
+│   ├── build_qlora_dataset.py
+│   ├── qlora_train.py
+│   └── qlora_inference.py
 │
 ├── README.md
 ├── requirements.txt
 ├── LICENSE
 └── .gitignore
-```
 
 ---
 
-# Technology Stack
+## Technology Stack
+
+### Core NLP & Retrieval
 
 - Python
 - Sentence Transformers
-- BGE-M3
+- BAAI/BGE-M3
 - FAISS
-- Ollama
-- Llama 3.2
-- Gradio
 - NumPy
+
+### Language Models
+
+- Llama 3.2 (Ollama)
+- TinyLlama-1.1B-Chat
+
+### Fine-Tuning & Adaptation
+
+- PEFT
+- LoRA
+- QLoRA Workflow Exploration
+- Transformers
+- TRL
+
+### User Interface
+
+- Gradio
+
+### Development & Experimentation
+
+- Visual Studio Code
+- Kaggle Notebooks
+- Tesla T4 GPU
 
 ---
 
@@ -318,6 +385,51 @@ This work investigates:
 - Faithfulness-aware response generation
 - Explainable AI systems
 - Trustworthy multilingual NLP
+
+
+# LoRA / QLoRA Exploration
+
+As an extension of the core Cross-Lingual RAG framework, a parameter-efficient fine-tuning workflow was explored using LoRA adapters, PEFT, TinyLlama-1.1B, and Tesla T4 GPUs.
+
+### QLoRA Experiment Setup
+
+- Model: TinyLlama-1.1B-Chat
+- Framework: PEFT
+- Hardware: Tesla T4 GPU
+- Dataset Size: 120 multilingual examples
+- Languages:
+  - English
+  - Telugu-English (Tenglish)
+  - Hindi-English (Hinglish)
+  - Romanized Arabic (Arabizi)
+
+### LoRA Configuration
+
+- Rank (r): 16
+- Alpha: 32
+- Dropout: 0.05
+- Target Modules:
+  - q_proj
+  - v_proj
+
+### Adapter Statistics
+
+| Metric | Value |
+|----------|-----------|
+| Trainable Parameters | 2,252,800 |
+| Total Parameters | 1,102,301,184 |
+| Trainable Percentage | 0.2044% |
+
+### Outcomes
+
+- Successfully configured a parameter-efficient fine-tuning workflow using LoRA adapters.
+- Built a multilingual instruction dataset for fine-tuning experiments.
+- Validated GPU-based adapter training on Tesla T4 hardware.
+- Explored multilingual adaptation for English, Tenglish, Hinglish, and Arabizi query styles.
+
+### Research Note
+
+The LoRA experiment served as a proof-of-concept study for efficient multilingual model adaptation. Larger datasets and extended training runs remain future work.
 
 ---
 
