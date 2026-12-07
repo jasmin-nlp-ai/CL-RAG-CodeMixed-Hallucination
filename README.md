@@ -133,7 +133,7 @@ keef machine translation works?
 
 ## Telugu-English (Tenglish) Query
 
-assets/scholarship_demo.png.png
+![alt text](scholarship_demo.png-3.png)
 
 **Query**
 
@@ -149,7 +149,7 @@ The system successfully retrieves relevant English knowledge and generates a gro
 
 ## Hindi-English (Hinglish) Query
 
-assets/hinglish_demo.png.png
+![alt text](hinglish_demo.png-2.png)
 
 **Query**
 
@@ -165,7 +165,7 @@ The system successfully aligns Hindi-English code-mixed queries with English kno
 
 ## Cross-Lingual Retrieval Query
 
-assets/cross_lingual_demo.png.png
+![alt text](cross_lingual_demo.png-4.png)
 
 **Query**
 
