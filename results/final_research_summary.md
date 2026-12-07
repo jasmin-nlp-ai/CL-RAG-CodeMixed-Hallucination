@@ -1,4 +1,7 @@
 Final Research Summary
+Objective
+Develop a Faithfulness-Grounded Cross-Lingual Retrieval-Augmented Generation system for low-resource and code-mixed languages.
+
 Supported Languages
 ✅ English
 
@@ -13,7 +16,7 @@ Embedding Model: BGE-M3
 
 Vector Database: FAISS
 
-Generator: Llama 3.2 (Ollama)
+Generator: Llama 3.2 via Ollama
 
 Evaluation Results
 Top-1 Accuracy: 75%
@@ -22,20 +25,17 @@ Top-3 Accuracy: 100%
 
 Faithfulness Evaluation: Grounded responses generated successfully on benchmark queries.
 
-Key Findings
-English queries achieved reliable retrieval and grounded generation.
+Findings
+Tenglish queries achieved successful retrieval and generation.
 
-Telugu-English (Tenglish) queries demonstrated successful cross-lingual retrieval.
+Hinglish queries achieved successful retrieval and generation.
 
-Hindi-English (Hinglish) queries demonstrated successful retrieval and answer generation.
-
-Romanized Arabic (Arabizi) queries showed partial success. Concept detection was successful, but retrieval alignment was weaker compared to Tenglish and Hinglish.
+Arabizi queries demonstrated concept recognition but weaker retrieval alignment.
 
 Prompt engineering improved grounding and reduced hallucinated outputs.
 
 Future Work
 Larger multilingual benchmark datasets
-Automated hallucination detection
-Advanced faithfulness evaluation
 Improved Arabizi retrieval alignment
+Automated hallucination detection
 Hugging Face deployment
