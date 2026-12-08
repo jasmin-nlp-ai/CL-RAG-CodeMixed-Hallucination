@@ -1,0 +1,5 @@
+# 6. Limitations
+
+This work represents a proof-of-concept study and has several limitations. First, the evaluation benchmark is relatively small and should not be interpreted as a comprehensive assessment of multilingual retrieval performance. Second, the knowledge base consists of a limited set of factual passages covering selected AI-related topics. Third, faithfulness evaluation relies on lexical overlap and therefore does not capture deeper semantic relationships between retrieved evidence and generated responses.
+
+Additionally, the framework demonstrates weaker retrieval alignment for Romanized Arabic (Arabizi) queries, suggesting that transliterated language varieties remain challenging for multilingual retrieval systems. Future work should evaluate the framework on larger datasets, more languages, and more rigorous faithfulness metrics.
