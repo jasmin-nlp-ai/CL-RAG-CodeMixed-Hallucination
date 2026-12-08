@@ -1,0 +1,25 @@
+[
+  {"query":"What is RAG?","language":"English","expected_topic":"RAG"},
+  {"query":"What is FAISS?","language":"English","expected_topic":"FAISS"},
+  {"query":"What is Machine Learning?","language":"English","expected_topic":"Machine Learning"},
+  {"query":"What are embeddings?","language":"English","expected_topic":"Embeddings"},
+  {"query":"What is prompt engineering?","language":"English","expected_topic":"Prompt Engineering"},
+
+  {"query":"RAG ante enti?","language":"Tenglish","expected_topic":"RAG"},
+  {"query":"FAISS ante enti?","language":"Tenglish","expected_topic":"FAISS"},
+  {"query":"Machine Learning ante enti?","language":"Tenglish","expected_topic":"Machine Learning"},
+  {"query":"MBZUAI students ki scholarship untunda?","language":"Tenglish","expected_topic":"Scholarship"},
+  {"query":"Embeddings ante enti?","language":"Tenglish","expected_topic":"Embeddings"},
+
+  {"query":"RAG kya hai?","language":"Hinglish","expected_topic":"RAG"},
+  {"query":"FAISS kya hai?","language":"Hinglish","expected_topic":"FAISS"},
+  {"query":"Machine Learning kya hai?","language":"Hinglish","expected_topic":"Machine Learning"},
+  {"query":"Embeddings kya hai?","language":"Hinglish","expected_topic":"Embeddings"},
+  {"query":"Prompt engineering kya hai?","language":"Hinglish","expected_topic":"Prompt Engineering"},
+
+  {"query":"shu howa RAG?","language":"Arabizi","expected_topic":"RAG"},
+  {"query":"shu howa FAISS?","language":"Arabizi","expected_topic":"FAISS"},
+  {"query":"shu howa machine learning?","language":"Arabizi","expected_topic":"Machine Learning"},
+  {"query":"shu howa embeddings?","language":"Arabizi","expected_topic":"Embeddings"},
+  {"query":"keef retrieval works?","language":"Arabizi","expected_topic":"Cross-lingual Retrieval"}
+]
