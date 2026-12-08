@@ -6,7 +6,6 @@
 
 # Abstract
 
-
 Large Language Models (LLMs) often generate fluent but factually unsupported responses, particularly when handling multilingual, low-resource, and code-mixed language inputs. Retrieval-Augmented Generation (RAG) has emerged as a promising approach for improving factual grounding by incorporating external evidence during response generation. This paper presents a Faithfulness-Grounded Cross-Lingual RAG framework designed to support multilingual question answering across Telugu-English (Tenglish), Hindi-English (Hinglish), and Romanized Arabic (Arabizi) query styles. The proposed system integrates BGE-M3 multilingual embeddings, FAISS-based dense retrieval, and Llama 3.2 for evidence-grounded response generation.
 As a proof-of-concept study, the framework investigates the effectiveness of cross-lingual retrieval for code-mixed and transliterated language queries while evaluating response faithfulness and hallucination mitigation. Experimental results demonstrate successful retrieval of relevant English-language knowledge for multiple multilingual query styles, achieving Top-1 retrieval accuracy of 75% and Top-3 retrieval accuracy of 100% on a representative multilingual evaluation benchmark. Qualitative analysis further indicates that retrieval grounding improves factual consistency, while retrieval performance remains stronger for Tenglish and Hinglish queries than for Romanized Arabic (Arabizi) inputs.
 The findings suggest that retrieval-grounded generation offers a promising direction for trustworthy multilingual NLP systems and provides a foundation for future research on low-resource, code-mixed, and cross-lingual information access.
@@ -14,7 +13,6 @@ The findings suggest that retrieval-grounded generation offers a promising direc
 
 ---
 
-# 1. Introduction
 
 # 1. Introduction
 
@@ -46,7 +44,6 @@ The main contributions of this work are:
 
 ---
 
-# 2. Related Work
 
 # 2. Related Work
 
@@ -74,8 +71,6 @@ In contrast to previous work that focuses primarily on high-resource multilingua
 
 
 ---
-
-# 3. Methodology
 
 # 3. Methodology
 
@@ -286,7 +281,6 @@ Classifies outputs into two categories:
 
 ---
 
-# 4. Experimental Setup
 
 # 4. Experimental Setup
 
@@ -398,9 +392,6 @@ The experimental setup consisted of:
 
 The objective of this experiment was to investigate the feasibility of multilingual adaptation using parameter-efficient methods rather than establish definitive performance improvements.
 
----
-
-# 5. Results and Discussion
 
 # 5. Results and Discussion
 
@@ -569,7 +560,7 @@ Faithfulness evaluation indicates that retrieval-grounded generation can reduce 
 These findings suggest that retrieval-grounded generation represents a promising direction for building trustworthy multilingual NLP systems while highlighting opportunities for future research on low-resource and transliterated language varieties.
 ---
 
-# 6. Limitations
+
 
 # 6. Limitations
 
@@ -588,7 +579,6 @@ Future studies may also explore automated faithfulness evaluation metrics, stron
 
 ---
 
-# 8. Conclusion
 
 # 8. Conclusion
  
@@ -606,7 +596,6 @@ Overall, this work demonstrates the potential of Cross-Lingual Retrieval-Augment
 
 ---
 
-# References
 
 # References
 
