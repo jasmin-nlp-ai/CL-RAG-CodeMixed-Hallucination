@@ -55,7 +55,7 @@ Final Response
 
 ---
 
-# QLoRA Extension Workflow
+# LoRA / QLoRA Adaptation Workflow
 
 ```text
 Multilingual Instruction Dataset
@@ -150,11 +150,13 @@ keef machine translation works?
 
 # Evaluation Results
 
+Evaluation was conducted on a multilingual factual query benchmark covering English, Telugu-English (Tenglish), Hindi-English (Hinglish), and Romanized Arabic (Arabizi) query variants.
+
+
 | Metric | Score |
 |----------|-----------|
-| Top-1 Accuracy | 75% |
-| Top-3 Accuracy | 100% |
-
+| Top-1 Retrieval Accuracy | 75% |
+| Top-3 Retrieval Accuracy | 100% |
 ---
 
 # Key Observations
@@ -230,15 +232,10 @@ shu howa artificial intelligence?
 
 The system successfully identified the Artificial Intelligence concept but retrieved a less relevant supporting passage than expected.
 
-### Research Finding
 
-Retrieval alignment remained stronger for Telugu-English (Tenglish) and Hindi-English (Hinglish) queries than for Romanized Arabic (Arabizi) queries.
+### Key Research Finding
 
-This observation highlights an important future research direction for low-resource multilingual retrieval systems.
-
-### Status
-
-⚠️ Partial Success
+Retrieval performance remained strongest for Telugu-English (Tenglish) and Hindi-English (Hinglish) queries, while Romanized Arabic (Arabizi) queries exhibited lower retrieval alignment. This highlights a promising research direction for low-resource multilingual retrieval systems.
 
 ---
 
@@ -368,21 +365,18 @@ CL-RAG-CodeMixed-Hallucination
 
 ---
 
-# Research Contribution
 
-This work investigates:
+# Research Contributions
 
-- Cross-lingual information retrieval
-- Telugu-English (Tenglish) code-mixed question answering
-- Hindi-English (Hinglish) code-mixed question answering
-- Romanized Arabic (Arabizi) retrieval
-- Retrieval-Augmented Generation (RAG)
-- Hallucination mitigation through grounded retrieval
-- Faithfulness-aware response generation
-- Explainable AI systems
-- Trustworthy multilingual NLP
-- Parameter-efficient multilingual model adaptation using LoRA/PEFT workflows
+1. Constructed a multilingual factual retrieval benchmark covering English, Tenglish, Hinglish, and Arabizi query styles.
 
+2. Developed a cross-lingual Retrieval-Augmented Generation framework using BGE-M3 embeddings and FAISS retrieval.
+
+3. Investigated retrieval faithfulness and hallucination mitigation in multilingual and code-mixed settings.
+
+4. Performed qualitative error analysis to identify retrieval challenges in Romanized Arabic (Arabizi) queries.
+
+5. Explored parameter-efficient multilingual adaptation through LoRA/PEFT workflows on TinyLlama-1.1B.
 ---
 
 # LoRA / QLoRA Exploration
@@ -431,8 +425,7 @@ As an extension of the core Cross-Lingual RAG framework, a parameter-efficient f
 
 ## Research Note
 
-The LoRA experiment served as a proof-of-concept study for efficient multilingual model adaptation. Larger datasets and extended training runs remain future work.
-
+This work includes an exploratory PEFT/LoRA adaptation study using TinyLlama-1.1B and a small multilingual instruction dataset (120 examples). The objective was to investigate the feasibility of parameter-efficient multilingual adaptation rather than establish definitive performance gains. Larger-scale experiments remain future work.
 ---
 
 # Future Work
