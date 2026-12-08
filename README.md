@@ -292,13 +292,15 @@ CL-RAG-CodeMixed-Hallucination
 ├── paper
 │   ├── abstract.md
 │   ├── introduction.md
-│   ├── literature_review.md
+│   ├── related_work.md
 │   ├── methodology.md
 │   ├── implementation.md
+│   ├── experimental_setup.md
 │   ├── results.md
-│   ├── conclusion.md
-│   └── final_research_summary.md
-│
+│   ├── limitations.md
+│   ├── references.md
+│   ├── final_paper.md
+│   └── final_paper.pdf
 ├── results
 │   ├── arabizi_analysis.md
 │   ├── evaluation_results.csv
