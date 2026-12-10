@@ -446,9 +446,11 @@ This work includes an exploratory PEFT/LoRA adaptation study using TinyLlama-1.1
 
 # Author
 
-**Thaminah Jasmin**
+**Thaminah Jasmin Sheik**
 
-AI & NLP Research Enthusiast
+Master of Computer Applications (MCA), Andhra University
+
+GitHub: https://github.com/jasmin-nlp-ai
 
 ### Research Interests
 
