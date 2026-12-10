@@ -11,6 +11,10 @@ This project serves as a proof-of-concept implementation supporting future resea
 - Hallucination mitigation
 - Trustworthy NLP systems
 
+
+## Research Paper
+
+📄 [View Full Paper](paper/final_paper.pdf)
 ---
 
 # Research Motivation
