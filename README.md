@@ -285,10 +285,7 @@ CL-RAG-CodeMixed-Hallucination
 │   ├── arabizi_fact_v1.json
 │   └── qlora_train.json
 │
-├── models
-│
-├── notebooks
-│
+|
 ├── paper
 │   ├── abstract.md
 │   ├── introduction.md
