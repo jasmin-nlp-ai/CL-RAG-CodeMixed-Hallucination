@@ -17,6 +17,11 @@ This project serves as a proof-of-concept implementation supporting future resea
 📄 [View Full Paper](paper/final_paper.pdf)
 ---
 
+## Citation
+
+DOI: https://doi.org/10.5281/zenodo.25087909
+---
+
 # Research Motivation
 
 Large Language Models often generate fluent but factually unsupported answers when dealing with low-resource, multilingual, and code-mixed inputs.
